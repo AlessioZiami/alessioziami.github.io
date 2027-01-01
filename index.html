@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alessio Ziami · Software & Game Developer</title>
+  <title>Alessio Ziami - Software & Game Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link
     href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap"
@@ -128,88 +128,6 @@
       min-height: 35vh;
       padding: 5rem;
       flex-direction: column;
-    }
-
-    .terminal {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      overflow: hidden;
-      font-family: 'JetBrains Mono', monospace;
-      backdrop-filter: blur(8px);
-    }
-
-    .term-bar {
-      background: var(--bg3);
-      padding: 0.6rem 1rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .dot {
-      width: 12px;
-      height: 12px;
-      border-radius: 50%
-    }
-
-    .dot.r {
-      background: #FF5F56
-    }
-
-    .dot.y {
-      background: #FFBD2E
-    }
-
-    .dot.g {
-      background: #27C93F
-    }
-
-    .term-title {
-      font-size: 0.7rem;
-      color: var(--muted);
-      margin-left: auto;
-      margin-right: auto
-    }
-
-    .term-body {
-      padding: 1.5rem;
-      font-size: 0.82rem;
-      line-height: 2
-    }
-
-    .t-muted {
-      color: var(--muted)
-    }
-
-    .t-green {
-      color: var(--green)
-    }
-
-    .t-blue {
-      color: var(--blue)
-    }
-
-    .t-purple {
-      color: var(--purple)
-    }
-
-    .t-amber {
-      color: var(--amber)
-    }
-
-    .t-white {
-      color: var(--text)
-    }
-
-    .cursor {
-      display: inline-block;
-      width: 8px;
-      height: 1.1em;
-      background: var(--green);
-      vertical-align: text-bottom;
-      animation: blink 1s step-end infinite
     }
 
     @keyframes blink {
@@ -800,30 +718,6 @@
       </div>
     </div>
 
-  </section>
-
-  <section>
-    <div class="terminal fade-up" style="transition-delay:0.2s">
-      <div class="term-bar">
-        <div class="dot r"></div>
-        <div class="dot y"></div>
-        <div class="dot g"></div>
-        <span class="term-title">alessio@dev ~ bash</span>
-      </div>
-      <div class="term-body">
-        <div><span class="t-green">➜</span> <span class="t-blue">~</span> <span class="t-white">whoami</span></div>
-        <div class="t-muted">Alessio Ziami</div>
-        <div style="margin-top:0.5rem"><span class="t-green">➜</span> <span class="t-blue">~</span> <span
-            class="t-white">cat skills.txt</span></div>
-        <div><span class="t-purple">solid:</span> <span class="t-muted">Java, OOP, algoritmi</span></div>
-        <div><span class="t-amber">learning:</span> <span class="t-muted">Unity, C#, game dev</span></div>
-        <div><span class="t-blue">next:</span> <span class="t-muted">Git avanzato, deploy</span></div>
-        <div style="margin-top:0.5rem"><span class="t-green">➜</span> <span class="t-blue">~</span> <span
-            class="t-white">cat status.txt</span></div>
-        <div><span class="t-amber">◉ </span><span class="t-muted">Primo gioco Unity in sviluppo</span></div>
-        <div><span class="t-green">➜</span> <span class="t-blue">~</span> <span class="cursor"></span></div>
-      </div>
-    </div>
   </section>
 
   <section class="about" id="about">
